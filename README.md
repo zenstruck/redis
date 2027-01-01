@@ -54,7 +54,7 @@ $proxy = Redis::create('redis:?host[host1]&host[host2]'); // Zenstruck\Redis<\Re
 $proxy = Redis::create('redis:?host[host1]&host[host2]&redis_cluster=1'); // Zenstruck\Redis<\RedisCluster>
 ```
 
-You can also create a Proxy from an exising instance of `\Redis|\RedisArray|\RedisCluster`:
+You can also create a Proxy from an existing instance of `\Redis|\RedisArray|\RedisCluster`:
 
 ```php
 use Zenstruck\Redis;
